@@ -1,0 +1,14 @@
+{
+  "asyncio-y-clientes-llm.md": "fundamentos",
+  "busqueda-hibrida-bm25-y-rrf.md": "recuperacion",
+  "chromadb-persistencia-y-crud.md": "bases-vectoriales",
+  "chunking-y-limpieza.md": "ingesta",
+  "embeddings-y-similitud.md": "recuperacion",
+  "ingesta-masiva-y-metadatos.md": "ingesta",
+  "langchain-lcel.md": "orquestacion",
+  "metricas-de-recuperacion.md": "evaluacion",
+  "pinecone-serverless-e-indices.md": "bases-vectoriales",
+  "pydantic-y-validacion.md": "fundamentos",
+  "rag-grounding-y-top-k.md": "recuperacion",
+  "resiliencia-y-logs.md": "fundamentos"
+}

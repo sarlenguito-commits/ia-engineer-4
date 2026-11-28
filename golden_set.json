@@ -1,0 +1,14 @@
+[
+  {"pregunta": "¿Para qué sirve with_retry en una cadena?", "documento_id_esperado": "langchain-lcel.md"},
+  {"pregunta": "¿Cómo limito cuántas llamadas se hacen a la vez con Semaphore?", "documento_id_esperado": "asyncio-y-clientes-llm.md"},
+  {"pregunta": "¿Cómo convierto los fallos de validación en mensajes propios con field_validator?", "documento_id_esperado": "pydantic-y-validacion.md"},
+  {"pregunta": "¿Qué jerarquía de separadores usa RecursiveCharacterTextSplitter?", "documento_id_esperado": "chunking-y-limpieza.md"},
+  {"pregunta": "¿Cuál es la diferencia entre get y query en PersistentClient?", "documento_id_esperado": "chromadb-persistencia-y-crud.md"},
+  {"pregunta": "¿Qué es Reciprocal Rank Fusion?", "documento_id_esperado": "busqueda-hibrida-bm25-y-rrf.md"},
+  {"pregunta": "¿Cómo evito que un usuario vea información que pertenece a otro?", "documento_id_esperado": "ingesta-masiva-y-metadatos.md"},
+  {"pregunta": "¿Qué pasa si el tamaño de los vectores no coincide con el del índice en la nube?", "documento_id_esperado": "pinecone-serverless-e-indices.md"},
+  {"pregunta": "¿Por qué el sistema puede inventar respuestas si le faltan datos y cómo se mide eso?", "documento_id_esperado": "metricas-de-recuperacion.md"},
+  {"pregunta": "¿Cómo hace una máquina para saber que dos frases con distintas palabras significan lo mismo?", "documento_id_esperado": "embeddings-y-similitud.md"},
+  {"pregunta": "¿Qué debe contestar el asistente cuando la información no está en los documentos?", "documento_id_esperado": "rag-grounding-y-top-k.md"},
+  {"pregunta": "¿Qué conviene registrar cuando una llamada a un proveedor falla y hay que repetirla?", "documento_id_esperado": "resiliencia-y-logs.md"}
+]
